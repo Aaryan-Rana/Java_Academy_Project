@@ -1,0 +1,4 @@
+com/techforge/jdbc/CourseDAO.class
+com/techforge/jdbc/StudentDAO.class
+com/techforge/jdbc/Main.class
+com/techforge/jdbc/DBConnection.class
